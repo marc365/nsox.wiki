@@ -1,5 +1,5 @@
 ### Project Description:
-This uses the mighty NAudio library by Mark Heath - I have embedded this into the console app so there are no dll dependencies, my code is in Program.cs
+This uses the mighty NAudio library by Mark Heath ( https://naudio.codeplex.com/ )- I have embedded this into the console app so there are no dll dependencies, my code is in Program.cs
 
 ### Usage:
 run in a command shell "NSox.exe -rec | NSox.exe -play" this will record and stream through stdout, then pipe it into stdin and play.
