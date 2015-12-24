@@ -12,4 +12,4 @@ run in a command shell "NSox.exe -rec | NSox.exe -play" this will record and str
 * NSox -rec -g722 | NSox -play -g722
 
 ### Notes:
-MP3, G722 encoding, conversion etc. near full sox (linux) command-line compatibility, partial functionality under mono in linux e.g. arecord -q -D hw -c 2 -f S16_LE -r 44100 | sox -q --buffer 17 -c 2 -b 16 -r 44100 -e signed -t raw - -c 1 -r 4000 -t raw - | mono NSox.exe -convert -g722 -br 48000
+MP3, G722 encoding, conversion etc. near full sox (linux) command-line compatibility, full functionality under windows, partial functionality under mono in linux e.g. arecord -q -D hw -c 2 -f S16_LE -r 44100 | sox -q --buffer 17 -c 2 -b 16 -r 44100 -e signed -t raw - -c 1 -r 4000 -t raw - | mono NSox.exe -convert -g722 -br 48000
